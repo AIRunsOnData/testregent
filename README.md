@@ -6,7 +6,7 @@ TestRegent answers one question for a team: would our tests notice if this code 
 It studies a project, chooses the tests it needs, writes them, and keeps a test only if it
 catches a planted bug. Approved tests then stay in CI/CD.
 
-> **Status: planning (v0.0.1).** The repository structure is in place; the product is being built.
+> **Status: planning (v0.0.2).** The repository structure is in place; the project is being built.
 > Nothing below is released yet.
 
 ## Planned
